@@ -1,114 +1,399 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>RivvCam — Situs Resmi GlassWare Apps</title>
-<meta name="claude:search" content="Situs resmi RivvCam, aplikasi kamera Android bergaya liquid glass dari GlassWare Apps. Berisi hitung mundur rilis versi 4.7.4, tombol unduh, daftar fitur, pengumuman, panduan pasang, dan tanya jawab.">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RivvCam v4.7.7 Universal Stable — Hadiah Tahun Baru 2027</title>
+<meta name="description" content="RivvCam v4.7.7 Universal Stable dirilis 1 Januari 2027 sebagai hadiah tahun baru dari Glassware Apps / Pusat RivvCam.">
 <style>
-:root{color-scheme:dark;--bg:#081222;--tx:#f4f7ff;--mu:#b4c0da;--g:rgba(255,255,255,.08);box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{background:var(--bg);color:var(--tx);font:16px/1.65 'Plus Jakarta Sans',system-ui,sans-serif;overflow-x:hidden}
-.bg{position:fixed;inset:-20%;z-index:-1;filter:blur(70px);background:radial-gradient(circle at 25% 25%,#2a6fa8 0,transparent 32%),radial-gradient(circle at 78% 35%,#6b3fa0 0,transparent 30%),radial-gradient(circle at 45% 78%,#17706c 0,transparent 32%);animation:m 18s ease-in-out infinite alternate}
-@keyframes m{to{transform:translate(6%,-5%) scale(1.1)}}
-.gl{background:linear-gradient(160deg,rgba(255,255,255,.17),var(--g) 35%,rgba(255,255,255,.04));backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);border:1px solid rgba(255,255,255,.22);box-shadow:inset 0 1px 1px rgba(255,255,255,.5),inset 0 -8px 20px rgba(255,255,255,.04),0 20px 45px rgba(0,0,0,.3);border-radius:28px}
-.wrap{max-width:920px;margin:auto;padding:0 18px}
-nav{position:sticky;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:5;display:flex;gap:4px;justify-content:space-between;align-items:center;padding:8px 10px 8px 18px;margin-top:10px;border-radius:99px}
-nav div{display:flex}nav a{color:var(--mu);text-decoration:none;font-size:13px;padding:6px 8px;border-radius:99px}nav a:hover{background:var(--g);color:#fff}
-header{text-align:center;padding:56px 0 20px}
-.av{width:124px;height:124px;border-radius:50%;padding:4px;background:conic-gradient(#6fd3e8,#9b7be8,#e8739b,#e8c66f,#6fe89b,#6fd3e8);margin-bottom:18px}
-h1{font-size:clamp(52px,15vw,104px);line-height:1;letter-spacing:-.04em;background:linear-gradient(#fff 45%,#9fc4ee);-webkit-background-clip:text;background-clip:text;color:transparent}
-h2{font-size:28px;line-height:1.25;letter-spacing:-.02em;margin:56px 0 14px}
-h3{font-size:18px;margin-bottom:6px}
-p,li{color:var(--mu)}header p{max-width:560px;margin:14px auto}
-.card{padding:22px;margin-bottom:14px}
-.rel{text-align:center}
-.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0}
-.cd div{padding:12px 0;border-radius:20px}.cd b{display:block;font-size:30px;font-variant-numeric:tabular-nums}.cd span{font-size:12px;color:var(--mu)}
-button{font:700 16px inherit;font-family:inherit;width:100%;max-width:420px;padding:16px;border:0;border-radius:99px;background:linear-gradient(#fff,#cfe0fa);color:#0b1830;cursor:pointer;transition:transform .25s;box-shadow:0 8px 30px rgba(140,190,255,.35)}
-button:active{transform:scale(.96)}button:disabled{background:var(--g);color:var(--mu);box-shadow:none;cursor:not-allowed;border:1px solid rgba(255,255,255,.2)}
-:focus-visible{outline:3px solid #8fd0ff;outline-offset:2px}
-details{padding:16px 20px;margin-bottom:10px;border-radius:22px}summary{cursor:pointer;font-weight:700}
-details ul{list-style:none;margin-top:8px}details li{padding:10px 0;border-top:1px solid rgba(255,255,255,.12)}details li b{display:block;color:var(--tx)}
-details>p{margin-top:8px}ol{padding-left:20px}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}.two .card{margin:0}
-a.l{color:#9fd4ff}
-footer{text-align:center;padding:50px 0 30px;font-size:14px;color:var(--mu)}
-@media(max-width:520px){nav strong{display:none}nav{justify-content:center;padding:8px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+:root{--bg:#050505;--card:rgba(255,255,255,.04);--line:rgba(255,255,255,.09);--y:#ffd21f;--y2:#ffb800;--text:#f6f6f6;--mut:#a3a3a8}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1240px,93%);margin:0 auto}
+p{color:var(--mut);line-height:1.7}
+h1,h2,h3{line-height:1.05;letter-spacing:-.03em}
+.y{color:var(--y)}
+.bgfx{position:fixed;inset:0;z-index:-1;background:
+ radial-gradient(900px 500px at 85% 8%,rgba(255,200,0,.20),transparent 60%),
+ radial-gradient(700px 500px at 0% 55%,rgba(255,190,0,.10),transparent 60%),
+ radial-gradient(800px 500px at 100% 100%,rgba(255,190,0,.12),transparent 60%),#050505}
+.bgfx:after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(#000,transparent 90%)}
+.swoosh{position:absolute;right:-12%;top:30%;width:70%;height:240px;border-radius:50%;border-top:3px solid rgba(255,210,31,.55);filter:blur(1.5px);transform:rotate(-14deg);box-shadow:0 -20px 80px rgba(255,200,0,.25)}
+.swoosh.s2{left:-20%;right:auto;top:62%;transform:rotate(10deg);opacity:.6}
 
-:root{color-scheme:light;--bg:#f6f8fd;--tx:#0c1830;--mu:#43516d;--g:rgba(255,255,255,.55)}
-.bg{opacity:.6;background:radial-gradient(circle at 25% 25%,#9fdcff 0,transparent 32%),radial-gradient(circle at 78% 35%,#d9c2ff 0,transparent 30%),radial-gradient(circle at 45% 78%,#b4f0e2 0,transparent 32%),radial-gradient(circle at 70% 68%,#ffd0e2 0,transparent 26%)}
-.gl{background:linear-gradient(155deg,rgba(255,255,255,.9),rgba(255,255,255,.35) 40%,rgba(255,255,255,.6));border-color:#fff;box-shadow:inset 0 2px 2px #fff,inset 0 -10px 22px rgba(130,165,230,.14),0 0 0 1px rgba(100,130,190,.14),0 18px 40px rgba(60,90,150,.16)}
-h1{background-image:linear-gradient(#14264a 40%,#4a7fc4)}
-nav a:hover{color:var(--tx)}
-button{background:linear-gradient(#3b8cff,#1762d9);color:#fff;box-shadow:inset 0 1px 1px rgba(255,255,255,.7),0 10px 28px rgba(30,110,230,.35)}
-button:disabled{border-color:rgba(90,110,150,.25);background:rgba(255,255,255,.7)}
-details li{border-color:rgba(30,60,120,.12)}
-a.l{color:#0b5cc4}
-:focus-visible{outline-color:#1762d9}
+/* NAV */
+header{position:fixed;top:14px;left:0;right:0;z-index:50}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 14px 10px 20px;border-radius:999px;background:rgba(14,14,14,.72);backdrop-filter:blur(18px);border:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;font-style:italic}
+.logo svg{width:34px;height:34px}
+.links{display:flex;gap:6px}
+.links a{padding:10px 16px;border-radius:999px;font-size:.84rem;color:#d3d3d6;transition:.2s;font-weight:500}
+.links a:hover,.links a.act{background:var(--y);color:#111}
+.pill{background:var(--y);color:#111;font-weight:800;font-size:.8rem;padding:11px 18px;border-radius:999px;display:flex;gap:8px;align-items:center}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.5rem}
 
-.wrap{max-width:680px;padding-bottom:90px}
-.bg{opacity:.75;background:linear-gradient(170deg,#cfe6ff,#f6f8fd 40%,#eadcff 75%,#d5f5ee)}
-nav{position:fixed;top:auto;bottom:calc(env(safe-area-inset-bottom,0px) + 12px);left:12px;right:12px;margin:auto;max-width:460px;justify-content:center;padding:8px}
-nav strong{display:none}nav div{width:100%;justify-content:space-around}nav a{font-weight:700;font-size:14px;padding:8px 12px}
-header{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;text-align:left;align-items:center;padding:36px 0 22px}
-.av{width:108px;height:108px;border-radius:28px;padding:0;margin:0;background:none;box-shadow:0 12px 28px rgba(50,80,140,.3)}
-h1{font-size:clamp(36px,11vw,58px)}
-header p{grid-column:1/-1;margin:12px 0 0}
-.rel{border-radius:38px;padding:26px 18px}
-.cd{gap:0;background:rgba(255,255,255,.65);border:1px solid #fff;border-radius:26px;box-shadow:inset 0 2px 8px rgba(70,100,170,.18)}
-.cd div.gl{background:none;border:0;box-shadow:none;border-radius:0;backdrop-filter:none;-webkit-backdrop-filter:none}
-.cd div+div.gl{border-left:1px solid rgba(40,70,130,.14)}
-.cd b{font-size:36px;color:#1762d9}
-h2{font-size:24px;margin-top:44px}
-.card,details{border-radius:20px}
-</style></head><body><div class="bg"></div><div class="wrap">
-<nav class="gl" aria-label="Menu"><strong>GlassWare Apps</strong><div><a href="#unduh">Unduh</a><a href="#info">Info</a><a href="#fitur">Fitur</a><a href="#tim">Tim</a><a href="#faq">FAQ</a></div></nav>
-<header>
-<img class="av" src="data:image/jpeg;base64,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" alt="Logo RivvCam">
-<h1>RivvCam</h1>
-<p><strong>Kamera liquid glass dari GlassWare Apps.</strong> Sebening kristal, sehalus air. Rumah resmi untuk setiap rilis dan pembaruan RivvCam, langsung dari pengembangnya.</p>
-</header>
-<main>
-<section id="unduh" class="gl card rel">
-<h3 id="st">RivvCam 4.7.4 Stable segera hadir</h3>
-<p>Rilis Tahun Baru: Sabtu, 2 Januari 2027 pukul 00.00 WIB</p>
-<div class="cd" aria-label="Hitung mundur"><div class="gl"><b id="d">–</b><span>Hari</span></div><div class="gl"><b id="h">–</b><span>Jam</span></div><div class="gl"><b id="mn">–</b><span>Menit</span></div><div class="gl"><b id="s">–</b><span>Detik</span></div></div>
-<button id="dl" disabled>Unduh Update RivvCam v4.7.4</button>
-<p id="note" style="font-size:13px;margin-top:10px">Tombol akan terbuka otomatis saat hitung mundur selesai.</p>
-</section>
-<section id="info"><h2>Pengumuman resmi</h2>
-<div class="gl card"><h3>Menyambut 2027 bersama RivvCam 4.7.4</h3><p>Halo, pengguna RivvCam. Kami mengawali tahun baru dengan versi Stable 4.7.4. Pembaruan ini kami jadwalkan terbit tepat pada 2 Januari 2027. Terima kasih sudah memotret, mencoba, dan memberi masukan bersama kami.</p></div>
-<div class="two"><div class="gl card"><h3>Kanal unduhan resmi</h3><p>Gunakan tombol di situs ini untuk mendapatkan berkas rilis. Hindari APK yang dibagikan ulang oleh pihak yang tidak kamu kenal, karena isinya bisa saja sudah diubah.</p></div>
-<div class="gl card"><h3>Sebelum memperbarui</h3><p>Siapkan ruang penyimpanan yang cukup dan cadangkan foto penting. Jika ada kendala setelah pembaruan, buka menu Diagnosa untuk mengecek kamera dan log error.</p></div></div>
-<h2>Cara memasang</h2><div class="gl card"><ol><li>Ketuk tombol unduh setelah rilis dibuka, lalu unduh berkas ZIP.</li><li>Ekstrak ZIP memakai pengelola berkas.</li><li>Buka APK. Jika diminta, izinkan pemasangan dari sumber tersebut.</li><li>Setelah terpasang, matikan lagi izin itu, lalu beri RivvCam akses kamera dan mikrofon saat dibutuhkan.</li></ol></div></section>
-<section id="fitur"><h2>37 fitur dalam satu kamera</h2><p style="margin-bottom:14px">Dari Gerak Lambat 120fps sampai Watermark kaca. Ketuk kategori untuk melihat rinciannya. Hasil dan ketersediaan sebagian fitur dapat bergantung pada perangkatmu.</p><div id="f"></div></section>
-<section id="tim"><h2>Orang di balik RivvCam</h2><div class="two"><div class="gl card"><p>Developer</p><h3>Rivadly As Rizally</h3><p>Pengembang RivvCam di bawah RivvApps, GlassWare Apps.</p></div><div class="gl card"><p>Ide kamera cair</p><h3>Restu Safitri</h3><p>Pemilik gagasan di balik nuansa kamera cair RivvCam.</p></div></div>
-<p style="margin-top:14px">Ikuti kabar terbaru di TikTok <a class="l" href="https://www.tiktok.com/@rivvapps_0132" target="_blank" rel="noopener">@rivvapps_0132</a>.</p></section>
-<section id="faq"><h2>Pertanyaan yang sering diajukan</h2>
-<details class="gl"><summary>Kapan versi 4.7.4 bisa diunduh?</summary><p>Mulai 2 Januari 2027 pukul 00.00 WIB.</p></details>
-<details class="gl"><summary>Mengapa berkasnya berbentuk ZIP?</summary><p>APK dikemas dalam ZIP. Ekstrak dulu, baru pasang.</p></details>
-<details class="gl"><summary>Apakah tersedia untuk iPhone?</summary><p>Belum. Berkas rilis ini berupa APK untuk Android. Tampilannya saja yang terinspirasi gaya iPhone.</p></details>
-<details class="gl"><summary>Apa yang perlu saya tahu soal Mode Google Camera?</summary><p>Mode ini menjepret memakai Google Camera asli, lalu hasilnya masuk ke galeri RivvCam.</p></details></section>
-</main>
-<footer>Dibuat dengan cinta oleh Rivadly As Rizally dan Restu Safitri<br>© 2027 GlassWare Apps (RivvApps). RivvCam 4.7.4<br>Nama produk lain adalah milik pemiliknya masing-masing dan tidak berafiliasi dengan RivvCam.</footer>
-</div>
+/* HERO */
+.hero{padding:150px 0 70px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.chip{display:inline-flex;gap:10px;align-items:center;padding:8px 16px;border:1px solid rgba(255,210,31,.35);background:rgba(255,210,31,.07);border-radius:999px;color:var(--y);font-weight:700;font-size:.82rem}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--y);box-shadow:0 0 12px var(--y);animation:p 1.4s infinite}
+@keyframes p{50%{opacity:.3}}
+.hero h1{font-size:clamp(3.2rem,8vw,7rem);font-style:italic;font-weight:900;margin:22px 0 10px}
+.hero h2{font-size:clamp(1.6rem,4vw,3.2rem);font-style:italic;font-weight:900;text-transform:uppercase;margin-bottom:22px}
+.hero p.lead{font-size:1.08rem;max-width:560px;font-style:italic}
+
+/* COUNTDOWN */
+.cd-box{margin-top:34px;padding:26px;border-radius:26px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(255,210,31,.28);box-shadow:0 20px 70px rgba(255,190,0,.10);max-width:620px}
+.cd-label{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--y);font-weight:800;margin-bottom:18px}
+.cd-label span:last-child{color:var(--mut)}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.cd div{background:#0c0c0c;border:1px solid var(--line);border-radius:18px;padding:18px 6px;text-align:center}
+.cd b{display:block;font-size:clamp(1.9rem,5vw,3.1rem);font-weight:900;font-variant-numeric:tabular-nums;color:#fff;letter-spacing:-.04em}
+.cd small{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
+.bar{height:6px;border-radius:9px;background:rgba(255,255,255,.08);margin-top:20px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--y2),var(--y));border-radius:9px;transition:width 1s}
+
+.actions{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:17px 28px;border-radius:999px;font-weight:800;font-size:.98rem;cursor:pointer;border:1px solid transparent;transition:.25s;font-family:inherit}
+.btn.dl{background:var(--y);color:#111;box-shadow:0 12px 40px rgba(255,200,0,.28)}
+.btn.dl:hover{transform:translateY(-3px)}
+.btn.dl.locked{background:linear-gradient(180deg,#3a3a3a,#262626);color:#c9c9c9;box-shadow:none;border-color:rgba(255,255,255,.12)}
+.btn.dl.locked:hover{transform:none}
+.btn.ghost{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.shake{animation:sh .45s}
+@keyframes sh{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}
+.official{display:flex;align-items:center;gap:14px;color:var(--mut);font-size:.85rem;margin-top:18px}
+.official:before,.official:after{content:"";height:1px;width:40px;background:var(--line)}
+
+/* PHONE */
+.phone-area{position:relative;display:flex;justify-content:center;min-height:640px;align-items:center}
+.ring{position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(255,210,31,.22),transparent 65%);filter:blur(10px)}
+.lens-deco{position:absolute;right:-90px;top:90px;width:320px;height:320px;border-radius:50%;border:30px solid rgba(255,210,31,.10);box-shadow:inset 0 0 60px rgba(255,200,0,.25);}
+.phone{position:relative;width:292px;height:600px;border-radius:46px;background:linear-gradient(145deg,#2a2a2a,#0d0d0d);padding:10px;border:1px solid rgba(255,255,255,.2);box-shadow:0 50px 100px rgba(0,0,0,.8),0 0 80px rgba(255,200,0,.15);transform:rotate(5deg);animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:rotate(5deg) translateY(-14px)}}
+.screen{height:100%;border-radius:38px;overflow:hidden;position:relative;background:linear-gradient(180deg,#ff9a3c 0%,#ff6a2c 22%,#7b3a5e 42%,#2c3b2a 60%,#14210f 100%)}
+.sun{position:absolute;left:50%;top:34%;width:46px;height:46px;border-radius:50%;background:#fff3c4;box-shadow:0 0 40px 14px rgba(255,220,120,.7);transform:translateX(-50%)}
+.hill{position:absolute;left:0;right:0;bottom:0;height:46%;background:linear-gradient(#25371b,#0c140a)}
+.ui-top{position:absolute;top:18px;left:0;right:0;display:flex;justify-content:center;gap:18px;color:var(--y);font-size:.85rem}
+.notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:84px;height:22px;background:#000;border-radius:20px;z-index:3}
+.modes{position:absolute;bottom:108px;left:0;right:0;display:flex;justify-content:center;gap:18px;font-size:.6rem;font-weight:800;color:#ddd}
+.modes .on{color:#111;background:var(--y);padding:3px 9px;border-radius:99px}
+.shutter{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);width:66px;height:66px;border-radius:50%;border:4px solid #fff;display:grid;place-items:center}
+.shutter i{width:50px;height:50px;border-radius:50%;background:#fff}
+.back-cam{position:absolute;left:-70px;top:60px;width:160px;height:210px;border-radius:30px;background:linear-gradient(145deg,#222,#0a0a0a);border:1px solid rgba(255,255,255,.18);transform:rotate(-8deg);box-shadow:0 30px 60px rgba(0,0,0,.7);z-index:0}
+.back-cam span{position:absolute;width:56px;height:56px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#455,#050505 65%);border:3px solid #3a3a3a}
+.back-cam span:nth-child(1){top:14px;left:14px}.back-cam span:nth-child(2){top:14px;left:84px}.back-cam span:nth-child(3){top:84px;left:14px}
+.back-cam em{position:absolute;right:20px;bottom:24px;width:34px;height:34px;border-radius:50%;background:conic-gradient(var(--y),#7a5c00,var(--y))}
+.float-badge{position:absolute;z-index:4;background:rgba(15,15,15,.88);backdrop-filter:blur(10px);border:1px solid rgba(255,210,31,.3);padding:12px 16px;border-radius:16px;font-size:.78rem;font-weight:700}
+.float-badge b{display:block;color:var(--y);font-size:1.2rem}
+.fb1{right:0;top:80px}.fb2{left:0;bottom:80px}
+
+/* FEATURE BAR */
+.fbar{display:grid;grid-template-columns:repeat(7,1fr);padding:22px 10px;border-radius:44px;background:linear-gradient(180deg,rgba(255,200,0,.12),rgba(255,255,255,.03));border:1px solid rgba(255,210,31,.35);margin-top:30px}
+.fbar div{text-align:center;padding:6px 8px;border-right:1px solid rgba(255,255,255,.12);font-size:.78rem;font-weight:600}
+.fbar div:last-child{border:0}
+.fbar svg{width:30px;height:30px;color:var(--y);margin-bottom:8px}
+
+/* SECTIONS */
+section{padding:100px 0}
+.tag{display:inline-flex;align-items:center;gap:10px;color:var(--y);font-weight:800;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase}
+.tag:before{content:"";width:22px;height:2px;background:var(--y)}
+.title{font-size:clamp(2.2rem,5vw,4rem);font-weight:900;font-style:italic;margin:16px 0 18px}
+.about-grid{display:grid;grid-template-columns:1fr 1.1fr 1fr;gap:26px;align-items:center}
+.stack{position:relative;height:340px}
+.stack div{position:absolute;inset:20px 30px;border-radius:18px;border:1px solid var(--line)}
+.stack div:nth-child(1){background:linear-gradient(135deg,#333,#111);transform:rotate(-9deg) translateX(-30px)}
+.stack div:nth-child(2){background:linear-gradient(135deg,#2c4a6b,#101a26);transform:rotate(-3deg) translateX(-8px)}
+.stack div:nth-child(3){background:linear-gradient(180deg,#ffb25a,#d6456c 45%,#2a3a58 80%);transform:rotate(4deg);box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.stack div:nth-child(3):after{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(transparent,#0b1220);border-radius:0 0 18px 18px}
+.card{padding:30px;border-radius:26px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(10px)}
+.dev{display:flex;gap:20px;align-items:center}
+.dev .ic{flex:none;width:90px;height:90px;border-radius:50%;background:radial-gradient(#2a2a2a,#0e0e0e);border:1px solid var(--line);display:grid;place-items:center;font-size:2.2rem;color:var(--y);font-weight:900}
+.dev h3{font-size:1.7rem;font-style:italic;font-weight:900}
+
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+.feat{padding:30px;border-radius:26px;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid var(--line);transition:.3s;position:relative;overflow:hidden}
+.feat:hover{transform:translateY(-6px);border-color:rgba(255,210,31,.5)}
+.feat:before{content:"";position:absolute;right:-60px;top:-60px;width:160px;height:160px;border-radius:50%;background:radial-gradient(rgba(255,210,31,.22),transparent 70%)}
+.feat .ico{width:54px;height:54px;border-radius:16px;background:rgba(255,210,31,.12);border:1px solid rgba(255,210,31,.3);display:grid;place-items:center;margin-bottom:22px;color:var(--y);font-size:1.5rem}
+.feat h3{font-size:1.25rem;margin-bottom:10px}
+.feat p{font-size:.9rem}
+
+.tech{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+.pipe{display:flex;flex-direction:column;gap:14px}
+.step{display:flex;gap:18px;align-items:center;padding:20px 22px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+.step i{flex:none;width:42px;height:42px;border-radius:50%;background:var(--y);color:#111;font-style:normal;font-weight:900;display:grid;place-items:center}
+.step b{display:block;margin-bottom:3px}
+.step span{font-size:.85rem;color:var(--mut)}
+
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:16px;margin-top:44px}
+.gal div{border-radius:22px;border:1px solid var(--line);position:relative;overflow:hidden;transition:.4s}
+.gal div:hover{transform:scale(1.025)}
+.gal div:nth-child(1){grid-row:span 2;background:linear-gradient(180deg,#ffb347,#e2436b 50%,#1a2742)}
+.gal div:nth-child(2){background:linear-gradient(135deg,#143a2b,#0a1a12 60%,#bda23a)}
+.gal div:nth-child(3){grid-column:span 2;background:linear-gradient(120deg,#0b1a33,#2e4f8a 55%,#ffcf6a)}
+.gal div:nth-child(4){background:linear-gradient(160deg,#3a1f4d,#0e0a14)}
+.gal div:nth-child(5){background:linear-gradient(160deg,#4d3a1f,#14100a)}
+.gal div:nth-child(6){grid-column:span 2;background:linear-gradient(90deg,#222,#050505 55%,#6a5200)}
+.gal span{position:absolute;left:16px;bottom:14px;font-size:.78rem;font-weight:800;padding:6px 12px;border-radius:99px;background:rgba(0,0,0,.55);backdrop-filter:blur(8px)}
+
+.gift{position:relative;border-radius:40px;padding:70px 40px;text-align:center;overflow:hidden;background:linear-gradient(145deg,#1b1500,#0a0a0a 55%,#1b1500);border:1px solid rgba(255,210,31,.4)}
+.gift:before{content:"";position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent,rgba(255,210,31,.12),transparent 30%);animation:rot 12s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+.gift>*{position:relative}
+.gift h2{font-size:clamp(2rem,5vw,4rem);font-style:italic;font-weight:900;margin:16px 0}
+.gift p{max-width:600px;margin:0 auto 28px}
+.specs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:860px;margin:0 auto 34px}
+.specs div{padding:16px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
+.specs b{display:block;color:var(--y);font-size:1.2rem}
+.specs small{color:var(--mut);font-size:.72rem;text-transform:uppercase;letter-spacing:.1em}
+
+.faq{max-width:860px;margin:44px auto 0}
+.faq details{border:1px solid var(--line);border-radius:18px;padding:20px 24px;margin-bottom:12px;background:var(--card)}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between}
+.faq summary:after{content:"+";color:var(--y);font-size:1.4rem;line-height:1}
+.faq details[open] summary:after{content:"–"}
+.faq p{margin-top:12px;font-size:.92rem}
+
+footer{border-top:1px solid var(--line);padding:50px 0 30px;background:rgba(0,0,0,.5)}
+.fg{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-bottom:30px}
+.fg a{color:var(--mut);margin-right:22px;font-size:.88rem}.fg a:hover{color:var(--y)}
+.copy{font-size:.8rem;color:#6d6d72;border-top:1px solid var(--line);padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+#toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,120px);background:#161616;border:1px solid rgba(255,210,31,.5);color:#fff;padding:16px 24px;border-radius:18px;font-weight:600;font-size:.9rem;z-index:99;transition:.4s;max-width:92%;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.7)}
+#toast.show{transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(26px);transition:.7s}.rv.in{opacity:1;transform:none}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:98}
+
+@media(max-width:1000px){
+ .hero-grid,.tech{grid-template-columns:1fr}
+ .phone-area{min-height:560px}
+ .about-grid{grid-template-columns:1fr}
+ .grid3{grid-template-columns:1fr 1fr}
+ .fbar{grid-template-columns:repeat(4,1fr);border-radius:30px;row-gap:16px}
+ .links{display:none;position:absolute;top:70px;left:0;right:0;flex-direction:column;background:#0e0e0e;border:1px solid var(--line);border-radius:24px;padding:12px}
+ .links.open{display:flex}.burger{display:block}.pill{display:none}
+ .gal{grid-template-columns:1fr 1fr}.gal div:nth-child(3),.gal div:nth-child(6){grid-column:span 2}
+ .specs{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+ .grid3{grid-template-columns:1fr}.fbar{grid-template-columns:repeat(2,1fr)}
+ .cd{gap:8px}.hero{padding-top:120px}.back-cam,.lens-deco{display:none}.fb1,.fb2{display:none}
+}
+</style>
+</head>
+<body>
+<div class="bgfx"><div class="swoosh"></div><div class="swoosh s2"></div></div>
+<canvas id="confetti"></canvas>
+
+<header><div class="wrap"><div class="nav">
+ <a href="#home" class="logo"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="#ffd21f"/><g stroke="#111" stroke-width="2.4" fill="none"><circle cx="20" cy="20" r="5"/><path d="M20 15L28 8M25 20L35 22M20 25L18 35M15 20L5 18M16 16L9 9"/></g></svg>RivvCam</a>
+ <nav class="links" id="links">
+  <a href="#home" class="act">Beranda</a><a href="#fitur">Fitur</a><a href="#teknologi">Teknologi</a><a href="#galeri">Galeri</a><a href="#unduh">Unduh</a><a href="#faq">FAQ</a><a href="#dev">Developer</a>
+ </nav>
+ <a href="#unduh" class="pill">🎁 v4.7.7</a>
+ <button class="burger" id="burger" aria-label="menu">☰</button>
+</div></div></header>
+
+<section class="hero" id="home" style="padding-bottom:50px"><div class="wrap">
+ <div class="hero-grid">
+  <div class="rv">
+   <span class="chip"><i class="dot"></i>RivvCam 4.7.7 · Universal Stable</span>
+   <h1>Rivv<span class="y">Cam</span></h1>
+   <h2>Hadiah <span class="y">Tahun Baru 2027.</span></h2>
+   <p class="lead">Versi stabil universal terbaru RivvCam hadir sebagai hadiah spesial dari Glassware Apps / Pusat RivvCam untuk seluruh pengguna. Siapkan kameramu — rilis resmi tinggal menghitung detik.</p>
+
+   <div class="cd-box">
+    <div class="cd-label"><span id="cdState">⏳ Menuju rilis</span><span>1 Januari 2027 · 00:00 WIB</span></div>
+    <div class="cd">
+     <div><b id="d">00</b><small>Hari</small></div>
+     <div><b id="h">00</b><small>Jam</small></div>
+     <div><b id="m">00</b><small>Menit</small></div>
+     <div><b id="s">00</b><small>Detik</small></div>
+    </div>
+    <div class="bar"><i id="bar"></i></div>
+   </div>
+
+   <div class="actions">
+    <a id="dlHero" class="btn dl locked" href="#unduh" data-dl>
+     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 3v12M6 11l6 6 6-6M4 21h16"/></svg>
+     <span class="dltxt">Unduh · Terkunci 🔒</span>
+    </a>
+    <a href="#fitur" class="btn ghost">▶ Jelajahi Fitur</a>
+   </div>
+   <div class="official">Official Version 4.7.7 · Universal Stable</div>
+  </div>
+
+  <div class="phone-area rv">
+   <div class="ring"></div><div class="lens-deco"></div>
+   <div class="back-cam"><span></span><span></span><span></span><em></em></div>
+   <div class="float-badge fb1"><b>v4.7.7</b>Universal Stable</div>
+   <div class="float-badge fb2"><b>Gratis</b>Hadiah 2027</div>
+   <div class="phone">
+    <div class="notch"></div>
+    <div class="screen">
+     <div class="ui-top"><span>⚡</span><span>◎</span><span>✦</span><span>⌖</span></div>
+     <div class="sun"></div><div class="hill"></div>
+     <div class="modes"><span>VIDEO</span><span class="on">PHOTO</span><span>PORTRAIT</span></div>
+     <div class="shutter"><i></i></div>
+    </div>
+   </div>
+  </div>
+ </div>
+
+ <div class="fbar rv">
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="3"/><circle cx="12" cy="13.5" r="3.5"/><path d="M8 7l1.5-3h5L16 7"/></svg><br>GCam<br>Processing</div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 1.5-2s0-2 1.5-2h2a3 3 0 0 0 3-3A9 9 0 0 0 12 3z"/><circle cx="8" cy="11" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="11" r="1"/></svg><br>Real-time<br>LUT &amp; Filter</div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M1 12h4M19 12h4"/></svg><br>Gyro EIS<br>Stabilization</div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M9 3l3 18M15 3l-3 18"/></svg><br>Liquid Glass<br>UI Experience</div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M7 8l2 8 3-6 3 6 2-8"/></svg><br>Watermark<br>Studio</div>
+  <div><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg><br>XPan &amp;<br>Slow Motion</div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 3-3 6 5"/></svg><br>Advanced<br>Gallery</div>
+ </div>
+</div></section>
+
+<section id="tentang" style="padding-top:60px"><div class="wrap">
+ <div class="about-grid">
+  <div class="rv"><span class="tag">Tentang RivvCam</span><h2 class="title">Kamera <span class="y">profesional</span> di genggamanmu.</h2></div>
+  <div class="stack rv"><div></div><div></div><div></div></div>
+  <div class="card rv" id="dev">
+   <div class="dev"><div class="ic">&lt;/&gt;</div>
+    <div><small class="y" style="font-weight:800;letter-spacing:.12em">DIRILIS OLEH</small><h3>Glassware Apps <span class="y">/ Pusat RivvCam</span></h3></div></div>
+   <p style="margin-top:18px">Satu visi: menghadirkan pengalaman kamera terbaik untuk pengguna Android. Versi 4.7.7 adalah bentuk terima kasih kami untuk komunitas di awal tahun 2027.</p>
+   <a href="#fitur" class="btn ghost" style="margin-top:12px;padding:12px 22px;font-size:.85rem">Pelajari Developer →</a>
+  </div>
+ </div>
+</div></section>
+
+<section id="fitur" style="background:linear-gradient(transparent,rgba(255,200,0,.04),transparent)"><div class="wrap">
+ <span class="tag">Fitur Unggulan</span>
+ <h2 class="title">Semua yang kamu butuhkan,<br><span class="y">dalam satu aplikasi.</span></h2>
+ <p style="max-width:620px">RivvCam v4.7.7 menggabungkan pemrosesan gambar canggih, kontrol manual, dan antarmuka modern yang nyaman dipakai.</p>
+ <div class="grid3">
+  <div class="feat rv"><div class="ico">📷</div><h3>GCam Processing</h3><p>Pemrosesan HDR+ dan detail tajam untuk hasil foto kaya warna di berbagai kondisi cahaya.</p></div>
+  <div class="feat rv"><div class="ico">🎨</div><h3>Real-time LUT &amp; Filter</h3><p>Terapkan LUT sinematik langsung saat memotret dan merekam, tanpa perlu edit ulang.</p></div>
+  <div class="feat rv"><div class="ico">🎯</div><h3>Gyro EIS Stabilization</h3><p>Stabilisasi elektronik berbasis giroskop untuk video handheld yang mulus.</p></div>
+  <div class="feat rv"><div class="ico">💎</div><h3>Liquid Glass UI</h3><p>Antarmuka kaca cair yang elegan, responsif, dan nyaman di mata.</p></div>
+  <div class="feat rv"><div class="ico">🏷️</div><h3>Watermark Studio</h3><p>Tambahkan watermark, info EXIF, dan branding pribadi dengan template siap pakai.</p></div>
+  <div class="feat rv"><div class="ico">⚡</div><h3>XPan &amp; Slow Motion</h3><p>Mode panorama XPan sinematik dan slow motion halus untuk momen dramatis.</p></div>
+ </div>
+</div></section>
+
+<section id="teknologi"><div class="wrap tech">
+ <div class="rv"><span class="tag">Teknologi</span><h2 class="title">Stabil. Universal. <span class="y">Siap pakai.</span></h2>
+  <p>Build Universal Stable berarti kompatibel dengan beragam perangkat Android dan telah melewati pengujian kestabilan, sehingga lebih aman dipakai sehari-hari.</p></div>
+ <div class="pipe">
+  <div class="step rv"><i>1</i><div><b>Capture</b><span>Sensor mentah diambil dengan multi-frame burst.</span></div></div>
+  <div class="step rv"><i>2</i><div><b>Process</b><span>Algoritma GCam menggabungkan frame dan menekan noise.</span></div></div>
+  <div class="step rv"><i>3</i><div><b>Grade</b><span>LUT &amp; filter real-time memberi karakter warna.</span></div></div>
+  <div class="step rv"><i>4</i><div><b>Export</b><span>Simpan dengan watermark dan kualitas maksimal.</span></div></div>
+ </div>
+</div></section>
+
+<section id="galeri"><div class="wrap">
+ <span class="tag">Galeri</span><h2 class="title">Dibidik dengan <span class="y">RivvCam.</span></h2>
+ <div class="gal">
+  <div class="rv"><span>Golden Hour</span></div><div class="rv"><span>Nature</span></div><div class="rv"><span>Cinematic Blue</span></div>
+  <div class="rv"><span>Night</span></div><div class="rv"><span>Portrait</span></div><div class="rv"><span>XPan Wide</span></div>
+ </div>
+</div></section>
+
+<section id="unduh"><div class="wrap">
+ <div class="gift rv">
+  <span class="chip">🎁 Hadiah Tahun Baru 2027</span>
+  <h2>RivvCam <span class="y">v4.7.7</span><br>Universal Stable</h2>
+  <p>Rilis spesial dari Glassware Apps / Pusat RivvCam. Tombol unduh akan terbuka otomatis saat hitung mundur mencapai nol, lalu mengarahkanmu ke MediaFire.</p>
+  <div class="specs">
+   <div><b>4.7.7</b><small>Versi</small></div><div><b>Stable</b><small>Channel</small></div><div><b>Universal</b><small>Build</small></div><div><b>APK</b><small>Format (ZIP)</small></div>
+  </div>
+  <div class="cd" style="max-width:520px;margin:0 auto 30px">
+   <div><b class="cd2" data-u="d">00</b><small>Hari</small></div><div><b class="cd2" data-u="h">00</b><small>Jam</small></div><div><b class="cd2" data-u="m">00</b><small>Menit</small></div><div><b class="cd2" data-u="s">00</b><small>Detik</small></div>
+  </div>
+  <a id="dlMain" class="btn dl locked" href="#unduh" data-dl style="font-size:1.1rem;padding:20px 38px">
+   <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 3v12M6 11l6 6 6-6M4 21h16"/></svg>
+   <span class="dltxt">Unduh · Terkunci 🔒</span>
+  </a>
+  <p style="margin-top:18px;font-size:.82rem">Berkas: RivvCam-v4.7.7-APK.zip · Ekstrak dahulu untuk mendapatkan APK</p>
+ </div>
+</div></section>
+
+<section id="faq" style="padding-top:20px"><div class="wrap">
+ <div style="text-align:center"><span class="tag">FAQ</span><h2 class="title">Pertanyaan umum</h2></div>
+ <div class="faq">
+  <details open><summary>Kapan RivvCam v4.7.7 dirilis?</summary><p>Rilis resmi pada 1 Januari 2027 pukul 00:00 WIB. Tombol unduh akan otomatis terbuka saat hitung mundur selesai.</p></details>
+  <details><summary>Apa arti Universal Stable?</summary><p>Build universal yang dirancang kompatibel dengan banyak perangkat Android dan berada di channel stabil.</p></details>
+  <details><summary>Bagaimana cara memasang?</summary><p>Unduh berkas ZIP dari MediaFire, ekstrak, lalu pasang APK dan izinkan instalasi dari sumber tidak dikenal bila diminta.</p></details>
+  <details><summary>Apakah gratis?</summary><p>Ya, versi ini dirilis sebagai hadiah tahun baru dari Glassware Apps / Pusat RivvCam.</p></details>
+ </div>
+</div></section>
+
+<footer><div class="wrap">
+ <div class="fg"><a href="#home" class="logo" style="margin-right:0">RivvCam</a>
+ <div><a href="#fitur">Fitur</a><a href="#teknologi">Teknologi</a><a href="#galeri">Galeri</a><a href="#unduh">Unduh</a><a href="#faq">FAQ</a></div></div>
+ <div class="copy"><span>© 2027 RivvCam · Glassware Apps / Pusat RivvCam</span><span>Capture Beyond Limits.</span></div>
+</div></footer>
+
+<div id="toast"></div>
+
 <script>
-const F=[
-['Baru di 4.7.4','Gerak Lambat 120fps:Video slow-motion asli 120fps|Selang Waktu:Timelapse ala iPhone dengan interval dinamis dan filter|XPAN:Panorama 65:24 ala Hasselblad XPAN dengan bingkai|Pindai Dokumen AI:KTP, kartu, struk, kertas; potong otomatis dan ekspor|Galeri ala iPhone:Pustaka dan Koleksi dengan tab kaca kristal|GCAM lebih cepat:Proses foto dan video config GCAM dipercepat'],
-['Kamera & Mesin Foto','Mode Google Camera:Jepret dengan Google Camera asli, masuk galeri RivvCam|GCAM & HDR+:Mesin foto ala Google Camera, config dan profil HD|Mode Malam:Foto gelap jadi terang dan bersih|AI CAM:Foto lebih jernih dan deteksi adegan|AI Perbaiki Foto:Perbaiki tajam, warna, dan noise sekali ketuk|Mode Pro:Kontrol manual ISO, rana, fokus, dan WB'],
-['Zoom','Zoom Custom:Atur tombol zoom sesukamu|Zoom Bulan:Bulan tajam dan detail di zoom tinggi|Peta Zoom ala S25 Ultra:Jendela pratinjau kaca dan kunci zoom di 20x ke atas'],
-['Potret & Bokeh','Gaya Potret iPhone:Cahaya studio, kontur, panggung, dan mono|Blur 9 bokeh + AI Blur:Blur sinematik yang mengunci subjek|Foto Live:Foto bergerak dengan stabilizer Pixel-grade'],
-['Video & Stabilizer','Stabilizer Pixel-grade:Gyro dan optical flow, crop minimal|Sinematik & Vlog:Video halus untuk jalan dan motor|Panorama & Foto 360°:Gabung foto lebar dan bola 360'],
-['Warna & Edit','Lab LUT:Buat LUT sendiri: preset, kurva, HSL, sebelum/sesudah|LUT .cube:Filter warna sendiri atau bawaan|Editor ala iPhone:Atur cahaya, warna, potong, dan filter|Watermark kaca:Tanda foto gaya jelly'],
-['Tampilan & Asisten','Liquid Glass:Kaca kristal cair di semua panel|Asisten AI:Ngobrol, atur kamera, bantu foto; jendela bisa digeser|Animasi pembuka RGB:Kamera hidup dari lingkaran tengah|Menu usap ke bawah:Menu fitur bisa diurut dan disembunyikan'],
-['Alat & Dasar','Pindai QR:Langsung dari jendela bidik|Timer 3/5/10:Hitung mundur sebelum jepret|Kisi & Level:Bantu komposisi tetap lurus|Flash lembut:Kilat yang tidak bikin silau|Diagnosa:Cek kamera dan log error|Jepret volume:Tombol volume jadi rana|Getar halus:Haptic saat jepret dan ganti mode|Cermin kamera depan:Selfie tidak terbalik']];
-const $=i=>document.getElementById(i);
-$('f').innerHTML=F.map(([t,l],i)=>{const a=l.split('|');return `<details class="gl"${i?'':' open'}><summary>${t} (${a.length})</summary><ul>${a.map(x=>{const p=x.indexOf(':',x.startsWith('XPAN')?4:0);return `<li><b>${x.slice(0,p)}</b>${x.slice(p+1)}</li>`}).join('')}</ul></details>`}).join('');
-const R=Date.parse('2027-01-02T00:00:00+07:00'),U='aHR0cHM6Ly93d3cubWVkaWFmaXJlLmNvbS9maWxlL2N6ZzZ6OWp6eHlnNjB5MS9SaXZ2Q2FtLXY0LjcuNC1BUEsuemlwL2ZpbGU=';
-function tick(){const x=Math.max(0,R-Date.now()),v=Math.ceil(x/1000);
-$('d').textContent=Math.floor(v/86400);$('h').textContent=Math.floor(v/3600)%24;$('mn').textContent=Math.floor(v/60)%60;$('s').textContent=v%60;
-if(!x){$('dl').disabled=false;$('st').textContent='RivvCam 4.7.4 Stable sudah rilis';$('note').textContent='Berkas ZIP berisi APK untuk Android.'}}
-$('dl').onclick=()=>{if(Date.now()<R)return;const a=document.createElement('a');a.href=atob(U);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()};
-tick();setInterval(tick,1000);
-</script></body></html>
+const RELEASE = new Date('2027-01-01T00:00:00+07:00').getTime();
+const START = new Date('2026-12-01T00:00:00+07:00').getTime();
+const LINK = 'https://www.mediafire.com/file/o8czxwerl946b04/RivvCam-v4.7.7-APK.zip/file';
+const pad = n => String(n).padStart(2,'0');
+const $ = id => document.getElementById(id);
+let unlocked = false, fired = false;
+
+function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),3200)}
+
+function setUnlocked(){
+  unlocked = true;
+  document.querySelectorAll('[data-dl]').forEach(b=>{
+    b.classList.remove('locked');
+    b.href = LINK; b.target = '_blank'; b.rel = 'noopener';
+    b.querySelector('.dltxt').textContent = 'Unduh RivvCam v4.7.7';
+  });
+  $('cdState').textContent = '🎉 Sudah dirilis!';
+  if(!fired){fired=true;confetti();toast('🎉 RivvCam v4.7.7 resmi dirilis! Ketuk Unduh untuk ke MediaFire.')}
+}
+
+function tick(){
+  const diff = RELEASE - Date.now();
+  if(diff <= 0){
+    ['d','h','m','s'].forEach(k=>$(k).textContent='00');
+    document.querySelectorAll('.cd2').forEach(e=>e.textContent='00');
+    $('bar').style.width='100%';
+    if(!unlocked) setUnlocked();
+    return;
+  }
+  const v = {d:Math.floor(diff/864e5),h:Math.floor(diff/36e5)%24,m:Math.floor(diff/6e4)%60,s:Math.floor(diff/1e3)%60};
+  for(const k in v){ $(k).textContent=pad(v[k]); }
+  document.querySelectorAll('.cd2').forEach(e=>e.textContent=pad(v[e.dataset.u]));
+  $('bar').style.width = Math.min(100,Math.max(0,(Date.now()-START)/(RELEASE-START)*100))+'%';
+}
+tick(); setInterval(tick,1000);
+
+document.querySelectorAll('[data-dl]').forEach(b=>b.addEventListener('click',e=>{
+  if(!unlocked){
+    e.preventDefault();
+    b.classList.remove('shake'); void b.offsetWidth; b.classList.add('shake');
+    toast('🔒 Masih terkunci. Unduhan terbuka 1 Januari 2027 pukul 00:00 WIB.');
+  }
+}));
+
+$('burger').onclick=()=>$('links').classList.toggle('open');
+document.querySelectorAll('.links a').forEach(a=>a.onclick=()=>$('links').classList.remove('open'));
+
+const io=new IntersectionObserver(es=>es.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('in'),i*70);io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+
+function confetti(){
+  const c=$('confetti'),x=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;
+  const P=Array.from({length:160},()=>({x:Math.random()*c.width,y:-20-Math.random()*c.height*.5,r:4+Math.random()*6,vy:2+Math.random()*4,vx:-2+Math.random()*4,c:['#ffd21f','#ffb800','#fff','#ff9a3c'][Math.floor(Math.random()*4)]}));
+  let f=0;(function a(){x.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;x.fillStyle=p.c;x.fillRect(p.x,p.y,p.r,p.r*1.6)});if(++f<260)requestAnimationFrame(a);else x.clearRect(0,0,c.width,c.height)})();
+}
+</script>
+</body>
+</html>
